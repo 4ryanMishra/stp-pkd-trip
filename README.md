@@ -258,7 +258,7 @@ MIT License (see LICENSE file)
 
 ## Contact
 
-For questions or collaboration inquiries, contact: [Your Email]
+For questions or collaboration inquiries, contact: am4aryanmishra@gmail.com
 
 ---
 
