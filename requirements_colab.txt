@@ -1,0 +1,15 @@
+# STP-PKD Colab Dependencies (Includes CUDA-Specific Packages)
+# Install on Colab T4/L4 GPU: pip install -r requirements_colab.txt
+
+# Include all base requirements
+-r requirements.txt
+
+# CUDA-Only: Mamba SSM (Structured State Space Models)
+# Requires CUDA 11.8+ and nvcc compiler
+mamba-ssm>=1.0.0
+
+# Google Drive Integration (pre-installed on Colab, listed for completeness)
+# google-colab>=1.0.0
+
+# Optional: Weights & Biases for experiment tracking
+# wandb>=0.15.0

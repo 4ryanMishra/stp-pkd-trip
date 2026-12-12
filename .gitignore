@@ -1,0 +1,142 @@
+# STP-PKD .gitignore — Repository-Specific Exclusions
+
+# ==============================================================================
+# Data Files (Raw & Processed)
+# ==============================================================================
+# Raw datasets (downloaded manually, too large for Git)
+data/raw/
+data/raw/*
+
+# Processed Parquet splits and calibration artifacts
+data/processed/
+data/processed/*
+
+# ==============================================================================
+# Training Runs & Checkpoints
+# ==============================================================================
+# Individual run manifests and predictions (backed up to Google Drive)
+runs/
+runs/*
+
+# PyTorch model checkpoints (*.pt files are large and stored on Drive)
+*.pt
+*.pth
+*.ckpt
+
+# ==============================================================================
+# Python & IDE
+# ==============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# ==============================================================================
+# Experiment & Logging
+# ==============================================================================
+# TensorBoard logs
+logs/
+*.tfevents.*
+
+# Weights & Biases
+wandb/
+
+# Temporary experiment outputs
+*.log
+*.out
+*.err
+
+# ==============================================================================
+# LaTeX & Paper Artifacts
+# ==============================================================================
+# LaTeX auxiliary files (auto-generated tables/figures stay versioned)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.toc
+paper/*.lof
+paper/*.lot
+
+# ==============================================================================
+# OS & System Files
+# ==============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# ==============================================================================
+# Git & Version Control
+# ==============================================================================
+# Git merge artifacts
+*.orig
+*.rej
+
+# ==============================================================================
+# Miscellaneous
+# ==============================================================================
+# Compressed archives
+*.zip
+*.tar.gz
+*.rar
+
+# Cache files
+*.cache
+.cache/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
